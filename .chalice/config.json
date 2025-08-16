@@ -1,0 +1,12 @@
+{
+  "version": "2.0",
+  "app_name": "piloto",
+  "stages": {
+    "dev": {
+      "api_gateway_stage": "api",
+      "iam_role_arn": "arn:aws:iam::445830509630:role/piloto-dev",
+      "manage_iam_role": false
+
+    }
+  }
+}
